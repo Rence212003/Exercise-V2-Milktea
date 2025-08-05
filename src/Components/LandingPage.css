@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.hero-section {
+  text-align: center;
+  padding: 40px;
+  background-color: #fff7ec;
+}
+
+.hero-image {
+  width:30%;
+  border-radius: 20px;
+}
+
+.hero-title {
+  font-size: 48px;
+  margin-top: 20px;
+  color: #260ead;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: #87644f;
+}
+
+.cta-button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background-color: #a56c3e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #7b4c29;
+}
